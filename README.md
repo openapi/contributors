@@ -37,5 +37,6 @@
 | <a href="https://github.com/Seraphim200001"><img src="https://github.com/Seraphim200001.png?size=40" alt="Seraphim200001" width="40" height="40"></a> | [Seraphim200001](https://github.com/Seraphim200001) | [openapi/openapi-php-sdk](https://github.com/openapi/openapi-php-sdk) |
 | <a href="https://github.com/Sadia-Tasnim-Meem"><img src="https://github.com/Sadia-Tasnim-Meem.png?size=40" alt="Sadia Tasnim Meem" width="40" height="40"></a> | [Sadia Tasnim Meem](https://github.com/Sadia-Tasnim-Meem) | [openapi/gknowledge](https://github.com/openapi/gknowledge) |
 | <a href="https://github.com/AdityaWagh06"><img src="https://github.com/AdityaWagh06.png?size=40" alt="AdityaWagh06" width="40" height="40"></a> | [Aditya Wagh](https://github.com/AdityaWagh06) | [openapi/gknowledge](https://github.com/openapi/gknowledge) |
+| <a href="https://github.com/jonxsong"><img src="https://github.com/jonxsong.png?size=40" alt="jonxsong" width="40" height="40"></a> |[Jon Zhang](https://github.com/jonxsong) | [openapi/gknowledge](https://github.com/openapi/gknowledge) |
 
 <!-- END OF CONTRIBUTORS LIST - add your row above this line -->
